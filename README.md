@@ -1,6 +1,7 @@
 # Campus Pizza - Proyecto de base de datos MySQL
 
-Este proyecto es un ejemplo de una base de datos para una pizzería. La idea es practicar cómo diseñar tablas, conectarlas con claves foráneas, insertar datos y responder preguntas usando consultas SQL.
+El propósito de este examen es diseñar una base de datos que permita gestionar eficientemente los productos, combos, pedidos y clientes de una pizzería. El sistema debe almacenar información sobre pizzas, panzarottis, otros productos no elaborados (bebidas, postres, etc.), adiciones y el menú disponible. Además, se deberán registrar los pedidos de los clientes, que pueden ser para consumir en el lugar o para recoger.
+
 
 ---
 
@@ -63,9 +64,45 @@ Con esta base de datos puedes:
 
 ---
 
+## ¿Cómo ejecutar los archivos?
+
+### 1. Tener MySQL instalado
+
+Puedes usar MySQL Workbench.
+
+### 2. Crear la base de datos y las tablas
+
+Abre una terminal y ejecuta:
+
+```bash
+mysql -u root -p < schema.sql
+```
+
+Esto crea la base de datos `campus_pizza` y todas sus tablas.
+
+### 3. Insertar los datos de prueba
+
+```bash
+mysql -u root -p < data.sql
+```
+
+Esto llena las tablas con datos de ejemplo.
+
+### 4. Conectarte y probar
+
+```bash
+mysql -u root -p campus_pizza
+```
+
+Ya dentro puedes escribir consultas, por ejemplo:
+
+```sql
+SELECT * FROM categorias;
+```
+
 ## Consultas del examen
 
-A continuación se resuelven las 20 consultas pedidas. Cada una tiene una pequeña explicación de lo que hace.
+A continuación se dan 20 consultas pedidas en el examen. Cada una tiene una pequeña explicación de lo que hace.
 
 ---
 
@@ -423,7 +460,7 @@ LIMIT 1;
 
 - `schema.sql`: crea la base de datos y todas las tablas con sus claves primarias y foráneas.
 - `data.sql`: inserta datos de prueba y recalcula los totales de los pedidos.
-- `README.md`: explicacion de las consultas realizadas.
+- `README.md`: explicacion de examen y de las consultas realizadas.
 
 ---
  ## Autor
